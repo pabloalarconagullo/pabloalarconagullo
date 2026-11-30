@@ -2,7 +2,7 @@
 
 <img src="assets/cabecera.svg" width="100%" alt="Pablo Alarcón Agulló, Graduado Social que programa"/>
 
-<img src="assets/escribiendo.svg" width="100%" alt="Calculadoras de despido, nómina y RETA · Más de 900 sentencias comentadas · Resumen diario del BOE laboral · Apps con Expo, Next.js y Supabase · Datos de clientes: siempre en local"/>
+<img src="assets/escribiendo.svg" width="100%" alt="Calculadoras de despido, nómina y RETA · Más de 950 sentencias comentadas · Resumen diario del BOE laboral · Apps con Expo, Next.js y Supabase · Datos de clientes: siempre en local"/>
 
 [![Web](https://img.shields.io/badge/graduadosocialred.es-1e3a70?style=for-the-badge&logo=googlechrome&logoColor=white)](https://graduadosocialred.es)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alarconagullopablo/)
@@ -18,7 +18,7 @@ Llevo el día a día del **Derecho del Trabajo y la Seguridad Social** a herrami
 - 🛠️ **Lo resuelvo con código:** TypeScript, React/Next.js, Node, Python y Supabase.
 - 🔒 **Cuando hay datos de clientes,** en local y sin subir nada a terceros.
 
-<div align="center"><img src="assets/cifras.svg" width="100%" alt="Más de 900 sentencias comentadas, 20 calculadoras laborales, resumen diario del BOE y más de 25 proyectos propios"/></div>
+<div align="center"><img src="assets/cifras.svg" width="100%" alt="Más de 950 sentencias comentadas, más de 20 calculadoras laborales, más de 370 convenios colectivos y más de 35 proyectos propios"/></div>
 
 ## 📝 Últimos artículos en el blog
 
@@ -36,7 +36,7 @@ Llevo el día a día del **Derecho del Trabajo y la Seguridad Social** a herrami
 
 | Proyecto | Qué es | Con qué |
 |---|---|---|
-| [**Graduado Social Red**](https://graduadosocialred.es) | Normativa laboral, más de 900 sentencias comentadas, convenios del BOE, calculadoras (despido, nómina, RETA, jubilación…) y resumen diario del BOE | Generador estático propio, GitHub Actions |
+| [**Graduado Social Red**](https://graduadosocialred.es) | Normativa laboral, más de 950 sentencias comentadas, más de 370 convenios del BOE con sus tablas, calculadoras (despido, nómina, RETA, jubilación…) y resumen diario del BOE | Generador estático propio, GitHub Actions |
 | [**All4Plans**](https://pabloalarconagullo.github.io/all4plans/) | App móvil para organizar planes en grupo y repartir gastos | Expo, Supabase |
 | [**Actas**](https://github.com/pabloalarconagullo/actas) | Actas de reunión: transcripción local con Whisper y redacción con Claude | PWA, Whisper en el navegador |
 | [**Portfolio «Notas al margen»**](https://portfolio-pablo.pabloalarcon.workers.dev) | El texto habla al cliente y, al margen, se anotan las decisiones técnicas ([código](https://github.com/pabloalarconagullo/portfolio)) | Next.js 16, Cloudflare |
@@ -50,6 +50,7 @@ Llevo el día a día del **Derecho del Trabajo y la Seguridad Social** a herrami
 - **Gestión de asesoría laboral**: empresas, trabajadores, expedientes, plazos legales, alertas y control de fijos discontinuos
 - **Registro horario**: PWA para fichar, con panel de RRHH
 - **Clasificador de notificaciones**: LexNET, sedes electrónicas y correo, con cálculo de plazos
+- **Contrario de guardia**: ataca una carta de despido, una demanda o un escrito como lo harían la otra parte, el juez o la Inspección, antes de enviarlo
 - **Elementos esenciales del contrato (RD 723/2026)**: genera el documento informativo para el trabajador
 - **Simulador de IRPF**, **herramientas laborales en HTML** y **checklist de colegiación**
 
@@ -64,6 +65,7 @@ Llevo el día a día del **Derecho del Trabajo y la Seguridad Social** a herrami
 
 **Apps y utilidades**
 - **Trading Simulator Pro**: bolsa con precios reales y dinero ficticio (Cloudflare Workers + Supabase)
+- **Radar de Subastas**: histórico y valoración de subastas públicas españolas
 - **PricePilot**: comparador de precios para Android · **JobPilot AI**: copiloto de búsqueda de empleo
 - **JARVIS**: asistente personal accesible desde el móvil · **Editores PDF locales** · **Reacción inversa** · **Panel de proyectos**
 
