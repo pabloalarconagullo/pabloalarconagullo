@@ -86,7 +86,7 @@ const cabecera = `<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="2
 // ---------- 2. Línea que se escribe sola ----------
 const frases = [
   'Calculadoras de despido, nómina y RETA',
-  'Más de 900 sentencias comentadas',
+  'Más de 950 sentencias comentadas',
   'Resumen diario del BOE laboral',
   'Apps con Expo, Next.js y Supabase',
   'Datos de clientes: siempre en local',
@@ -121,10 +121,10 @@ const escritura = `<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="
 
 // ---------- 3. Cifras ----------
 const cifras = [
-  ['+900', 'sentencias comentadas', '#60a5fa'],
-  ['20', 'calculadoras laborales', '#818cf8'],
-  ['Diario', 'resumen del BOE', '#c084fc'],
-  ['+25', 'proyectos propios', '#f472b6'],
+  ['+950', 'sentencias comentadas', '#60a5fa'],
+  ['+20', 'calculadoras laborales', '#818cf8'],
+  ['+370', 'convenios colectivos', '#c084fc'],
+  ['+35', 'proyectos propios', '#f472b6'],
 ];
 const tarjetas = cifras.map(([num, txt, color], i) => {
   const x = 20 + i * 245, b = 0.2 + i * 0.25;
