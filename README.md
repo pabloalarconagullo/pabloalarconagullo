@@ -23,11 +23,11 @@ Llevo el día a día del **Derecho del Trabajo y la Seguridad Social** a herrami
 ## 📝 Últimos artículos en el blog
 
 <!-- BLOG-POST-LIST:START -->
-- [Nómina de enero de 2027: todo lo que cambia (SMI, MEI, solidaridad, retenciones y bases)](https://graduadosocialred.es/blog/nomina-enero-2027-que-cambia.html)
-- [Edad de jubilación en 2027: 67 años o 65 con 38 años y 6 meses cotizados](https://graduadosocialred.es/blog/edad-jubilacion-2027-65-67-anos.html)
 - [Las pensiones subirán un 3,5 % en 2027: el cálculo con el IPC de noviembre y lo que falta por aprobar](https://graduadosocialred.es/blog/revalorizacion-pensiones-2027-3-5-por-ciento.html)
-- [Bases y tipos de cotización 2027: lo que ya fija la ley y lo que espera a la Orden](https://graduadosocialred.es/blog/bases-tipos-cotizacion-2027-mei-solidaridad.html)
-- [IPREM 2027: por qué seguirá en 600 euros y qué prestaciones dependen de él](https://graduadosocialred.es/blog/iprem-2027-prorroga-600-euros.html)
+- [Paga extra de Navidad 2026: cuándo se cobra, cuánto corresponde y cómo se calcula](https://graduadosocialred.es/blog/paga-extra-navidad-2026-cuando-se-cobra-calculo.html)
+- [Vacaciones sin disfrutar a 31 de diciembre: cuándo se pierden y cuándo se pueden pasar al año siguiente](https://graduadosocialred.es/blog/vacaciones-no-disfrutadas-31-diciembre-se-pierden.html)
+- [Trabajar en Navidad 2026: festivos de diciembre y enero, Nochebuena, Nochevieja y cómo se pagan](https://graduadosocialred.es/blog/trabajar-festivos-navidad-2026-nochebuena-nochevieja.html)
+- [Calendario laboral 2027: festivos de cada comunidad, puentes y cómo preparar el calendario de la empresa](https://graduadosocialred.es/blog/calendario-laboral-2027-festivos.html)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [Ver todo el blog](https://graduadosocialred.es/blog/)
