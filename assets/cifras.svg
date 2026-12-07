@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="140" viewBox="0 0 1000 140" role="img" aria-label="+950 sentencias comentadas, +20 calculadoras laborales, +370 convenios colectivos, +35 proyectos propios">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="140" viewBox="0 0 1000 140" role="img" aria-label="+1.000 sentencias comentadas, +20 calculadoras laborales, +370 convenios colectivos, +35 proyectos propios">
   <g opacity="0">
     <animate attributeName="opacity" to="1" dur=".6s" begin="0.2s" fill="freeze"/>
     <animateTransform attributeName="transform" type="translate" from="0 12" to="0 0" dur=".6s" begin="0.2s" fill="freeze"/>
     <rect x="20" y="14" width="225" height="112" rx="16" fill="#0d1a33" stroke="#60a5fa" stroke-opacity=".5"/>
-    <text x="42" y="70" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" fill="#60a5fa">+950</text>
+    <text x="42" y="70" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" fill="#60a5fa">+1.000</text>
     <text x="42" y="98" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15" fill="#cbd5e1">sentencias comentadas</text>
     <rect x="42" y="110" height="3" rx="1.5" fill="#60a5fa" width="0"><animate attributeName="width" to="181" dur="1.2s" begin="0.5s" fill="freeze"/></rect>
   </g>

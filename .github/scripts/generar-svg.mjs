@@ -86,7 +86,7 @@ const cabecera = `<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="2
 // ---------- 2. Línea que se escribe sola ----------
 const frases = [
   'Calculadoras de despido, nómina y RETA',
-  'Más de 950 sentencias comentadas',
+  'Más de 1.000 sentencias comentadas',
   'Resumen diario del BOE laboral',
   'Apps con Expo, Next.js y Supabase',
   'Datos de clientes: siempre en local',
@@ -121,7 +121,7 @@ const escritura = `<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="
 
 // ---------- 3. Cifras ----------
 const cifras = [
-  ['+950', 'sentencias comentadas', '#60a5fa'],
+  ['+1.000', 'sentencias comentadas', '#60a5fa'],
   ['+20', 'calculadoras laborales', '#818cf8'],
   ['+370', 'convenios colectivos', '#c084fc'],
   ['+35', 'proyectos propios', '#f472b6'],
