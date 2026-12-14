@@ -7,6 +7,9 @@
 [![Web](https://img.shields.io/badge/graduadosocialred.es-1e3a70?style=for-the-badge&logo=googlechrome&logoColor=white)](https://graduadosocialred.es)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alarconagullopablo/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-6d28d9?style=for-the-badge&logo=cloudflare&logoColor=white)](https://portfolio-pablo.pabloalarcon.workers.dev)
+[![Malt](https://img.shields.io/badge/Malt-FC5757?style=for-the-badge&logoColor=white)](https://www.malt.com/profile/pabloalarcon)
+
+<sub>🇬🇧 <i>Spanish labour-law practitioner who codes: calculators, case-law search and apps for payroll and HR firms. TypeScript, Next.js, Expo, Supabase.</i></sub>
 
 </div>
 
@@ -19,6 +22,13 @@ Llevo el día a día del **Derecho del Trabajo y la Seguridad Social** a herrami
 - 🔒 **Cuando hay datos de clientes,** en local y sin subir nada a terceros.
 
 <div align="center"><img src="assets/cifras.svg" width="100%" alt="Más de 1.000 sentencias comentadas, más de 20 calculadoras laborales, más de 370 convenios colectivos y más de 35 proyectos propios"/></div>
+
+## 🔭 Ahora mismo
+
+- 📅 **Cierre de año en Graduado Social Red:** cifras de 2027 (SMI, revalorización de pensiones, bases de cotización) y calendario laboral de 2027 por comunidades autónomas.
+- 📑 **Protocolos360:** genera los 17 protocolos y planes laborales de una empresa (acoso, desconexión digital, registro retributivo, igualdad, canal de denuncias…) con plantillas propias contrastadas con el BOE, en PDF y Word, sin depender de la IA.
+- 🏛️ **Radar de Subastas:** recoge cada día las subastas publicadas en el BOE y las guarda con su histórico para poder valorarlas.
+- 🌐 **Webs para pequeños negocios** de Elche y alrededores: rápidas y con precio cerrado.
 
 ## 📝 Últimos artículos en el blog
 
@@ -50,6 +60,7 @@ Llevo el día a día del **Derecho del Trabajo y la Seguridad Social** a herrami
 - **Gestión de asesoría laboral**: empresas, trabajadores, expedientes, plazos legales, alertas y control de fijos discontinuos
 - **Registro horario**: PWA para fichar, con panel de RRHH
 - **Clasificador de notificaciones**: LexNET, sedes electrónicas y correo, con cálculo de plazos
+- **Protocolos360**: 17 protocolos y planes laborales (acoso, igualdad, registro retributivo, canal de denuncias…) en PDF y Word, con su tramitación y evidencias
 - **Contrario de guardia**: ataca una carta de despido, una demanda o un escrito como lo harían la otra parte, el juez o la Inspección, antes de enviarlo
 - **Elementos esenciales del contrato (RD 723/2026)**: genera el documento informativo para el trabajador
 - **Simulador de IRPF**, **herramientas laborales en HTML** y **checklist de colegiación**
@@ -90,13 +101,21 @@ Llevo el día a día del **Derecho del Trabajo y la Seguridad Social** a herrami
 
 </div>
 
-## 🐍 Mis contribuciones
+## 📈 Actividad
 
 <div align="center">
+<img src="assets/actividad.svg" width="100%" alt="Actividad en GitHub durante los últimos 12 meses, incluidos los repositorios privados"/>
+<br><br>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pabloalarconagullo/pabloalarconagullo/output/serpiente-oscura.svg"/>
   <img src="https://raw.githubusercontent.com/pabloalarconagullo/pabloalarconagullo/output/serpiente.svg" width="100%" alt="Serpiente que recorre el gráfico de contribuciones"/>
 </picture>
 </div>
+
+## 🤝 ¿Trabajamos juntos?
+
+- **¿Tienes una asesoría o un despacho laboral?** Puedo convertir ese proceso que haces a mano cada mes en una herramienta: plazos, cálculos, documentos o avisos del BOE.
+- **¿Tienes un negocio sin web (o con una que no te trae clientes)?** Mira los [ejemplos y precios](https://portfolio-pablo.pabloalarcon.workers.dev/negocios) o escríbeme por [Malt](https://www.malt.com/profile/pabloalarcon).
+- **¿Eres Graduado Social o estudias Relaciones Laborales?** Todo lo que publico en [graduadosocialred.es](https://graduadosocialred.es) es gratis. Si echas algo en falta, dímelo por [LinkedIn](https://www.linkedin.com/in/alarconagullopablo/).
 
 <img src="assets/pie.svg" width="100%" alt="Gracias por pasarte"/>
