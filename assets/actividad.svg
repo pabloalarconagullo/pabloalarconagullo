@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="270" viewBox="0 0 1000 270" role="img" aria-label="1.833 contribuciones en 12 meses, 92 días con código publicado, 731 en noviembre, el mes más activo, 20 contribuciones por día activo. Contribuciones por mes: mar 27, abr 0, may 0, jun 0, jul 0, ago 59, sep 255, oct 289, nov 731, dic 472">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="270" viewBox="0 0 1000 270" role="img" aria-label="1.842 contribuciones en 12 meses, 92 días con código publicado, 731 en noviembre, el mes más activo, 20 contribuciones por día activo. Contribuciones por mes: mar 27, abr 0, may 0, jun 0, jul 0, ago 59, sep 255, oct 289, nov 731, dic 481">
 <defs><linearGradient id="fondo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#12284d"/></linearGradient></defs>
 <rect width="1000" height="270" rx="20" fill="url(#fondo)"/>
   <g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.250;1" dur="0.80s" fill="freeze"/>
     <rect x="20" y="20" width="300" height="52" rx="12" fill="#0d1a33" stroke="#60a5fa" stroke-opacity=".45"/>
-    <text x="40" y="55" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#60a5fa">1.833</text>
+    <text x="40" y="55" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#60a5fa">1.842</text>
     <text x="132" y="53" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" fill="#cbd5e1">contribuciones en 12 meses</text>
   </g>
   <g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.400;1" dur="1.00s" fill="freeze"/>
@@ -85,13 +85,13 @@
     </rect>
     <text x="887" y="36" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" fill="#94a3b8" text-anchor="middle">731<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.798;1" dur="1.98s" fill="freeze"/></text>
     <text x="887" y="240" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" fill="#94a3b8" text-anchor="middle">nov</text>
-    <rect x="925" y="106" width="48" height="116" rx="5" fill="#c084fc">
-      <animate attributeName="height" values="0;0;116" keyTimes="0;0.540;1" dur="1.74s" fill="freeze"/>
-      <animate attributeName="y" values="222;222;106" keyTimes="0;0.540;1" dur="1.74s" fill="freeze"/>
-      <title>dic 2026: 472 contribuciones</title>
+    <rect x="925" y="104" width="48" height="118" rx="5" fill="#c084fc">
+      <animate attributeName="height" values="0;0;118" keyTimes="0;0.540;1" dur="1.74s" fill="freeze"/>
+      <animate attributeName="y" values="222;222;104" keyTimes="0;0.540;1" dur="1.74s" fill="freeze"/>
+      <title>dic 2026: 481 contribuciones</title>
     </rect>
-    <text x="949" y="100" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" fill="#94a3b8" text-anchor="middle">472<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.804;1" dur="2.04s" fill="freeze"/></text>
+    <text x="949" y="98" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" fill="#94a3b8" text-anchor="middle">481<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.804;1" dur="2.04s" fill="freeze"/></text>
     <text x="949" y="240" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" fill="#94a3b8" text-anchor="middle">dic</text>
   </g>
-  <text x="980" y="262" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" fill="#64748b" text-anchor="end">Incluye repos privados · actualizado el 16 dic 2026</text>
+  <text x="980" y="262" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" fill="#64748b" text-anchor="end">Incluye repos privados · actualizado el 17 dic 2026</text>
 </svg>
