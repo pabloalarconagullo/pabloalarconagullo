@@ -33,11 +33,11 @@ Llevo el día a día del **Derecho del Trabajo y la Seguridad Social** a herrami
 ## 📝 Últimos artículos en el blog
 
 <!-- BLOG-POST-LIST:START -->
+- [Bases y tipos de cotización 2027: lo que ya fija la ley y lo que espera a la Orden](https://graduadosocialred.es/blog/bases-tipos-cotizacion-2027-mei-solidaridad.html)
 - [Nómina de enero de 2027: todo lo que cambia (SMI, MEI, solidaridad, retenciones y bases)](https://graduadosocialred.es/blog/nomina-enero-2027-que-cambia.html)
 - [Permiso retribuido de 5 días por hospitalización: ¿se extingue si el ingreso dura menos de 5 días?](https://graduadosocialred.es/blog/permiso-5-dias-hospitalizacion-alta-antes.html)
-- [Las pensiones subirán un 3,5 % en 2027: el cálculo con el IPC de noviembre y lo que falta por aprobar](https://graduadosocialred.es/blog/revalorizacion-pensiones-2027-3-5-por-ciento.html)
+- [Las pensiones subirán un 3,5 % en 2027: el cálculo con el IPC de noviembre y las cuantías aprobadas](https://graduadosocialred.es/blog/revalorizacion-pensiones-2027-3-5-por-ciento.html)
 - [Paga extra de Navidad 2026: cuándo se cobra, cuánto corresponde y cómo se calcula](https://graduadosocialred.es/blog/paga-extra-navidad-2026-cuando-se-cobra-calculo.html)
-- [Vacaciones sin disfrutar a 31 de diciembre: cuándo se pierden y cuándo se pueden pasar al año siguiente](https://graduadosocialred.es/blog/vacaciones-no-disfrutadas-31-diciembre-se-pierden.html)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [Ver todo el blog](https://graduadosocialred.es/blog/)
