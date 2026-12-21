@@ -33,11 +33,11 @@ Llevo el día a día del **Derecho del Trabajo y la Seguridad Social** a herrami
 ## 📝 Últimos artículos en el blog
 
 <!-- BLOG-POST-LIST:START -->
+- [Edad de jubilación en 2027: 67 años o 65 con 38 años y 6 meses cotizados](https://graduadosocialred.es/blog/edad-jubilacion-2027-65-67-anos.html)
 - [Bases y tipos de cotización 2027: lo que ya fija la ley y lo que espera a la Orden](https://graduadosocialred.es/blog/bases-tipos-cotizacion-2027-mei-solidaridad.html)
 - [Nómina de enero de 2027: todo lo que cambia (SMI, MEI, solidaridad, retenciones y bases)](https://graduadosocialred.es/blog/nomina-enero-2027-que-cambia.html)
 - [Permiso retribuido de 5 días por hospitalización: ¿se extingue si el ingreso dura menos de 5 días?](https://graduadosocialred.es/blog/permiso-5-dias-hospitalizacion-alta-antes.html)
 - [Las pensiones subirán un 3,5 % en 2027: el cálculo con el IPC de noviembre y las cuantías aprobadas](https://graduadosocialred.es/blog/revalorizacion-pensiones-2027-3-5-por-ciento.html)
-- [Paga extra de Navidad 2026: cuándo se cobra, cuánto corresponde y cómo se calcula](https://graduadosocialred.es/blog/paga-extra-navidad-2026-cuando-se-cobra-calculo.html)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [Ver todo el blog](https://graduadosocialred.es/blog/)
