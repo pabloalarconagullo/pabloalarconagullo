@@ -1,97 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="270" viewBox="0 0 1000 270" role="img" aria-label="2.031 contribuciones en 12 meses, 97 días con código publicado, 759 en noviembre, el mes más activo, 21 contribuciones por día activo. Contribuciones por mes: mar 27, abr 0, may 0, jun 0, jul 0, ago 59, sep 255, oct 289, nov 759, dic 642">
-<defs><linearGradient id="fondo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#12284d"/></linearGradient></defs>
-<rect width="1000" height="270" rx="20" fill="url(#fondo)"/>
-  <g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.250;1" dur="0.80s" fill="freeze"/>
-    <rect x="20" y="20" width="300" height="52" rx="12" fill="#0d1a33" stroke="#60a5fa" stroke-opacity=".45"/>
-    <text x="40" y="55" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#60a5fa">2.031</text>
-    <text x="132" y="53" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" fill="#cbd5e1">contribuciones en 12 meses</text>
-  </g>
-  <g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.400;1" dur="1.00s" fill="freeze"/>
-    <rect x="20" y="82" width="300" height="52" rx="12" fill="#0d1a33" stroke="#818cf8" stroke-opacity=".45"/>
-    <text x="40" y="117" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#818cf8">97</text>
-    <text x="84" y="115" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" fill="#cbd5e1">días con código publicado</text>
-  </g>
-  <g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.500;1" dur="1.20s" fill="freeze"/>
-    <rect x="20" y="144" width="300" height="52" rx="12" fill="#0d1a33" stroke="#c084fc" stroke-opacity=".45"/>
-    <text x="40" y="179" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#c084fc">759</text>
-    <text x="100" y="177" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" fill="#cbd5e1">en noviembre, el mes más activo</text>
-  </g>
-  <g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.571;1" dur="1.40s" fill="freeze"/>
-    <rect x="20" y="206" width="300" height="52" rx="12" fill="#0d1a33" stroke="#f472b6" stroke-opacity=".45"/>
-    <text x="40" y="241" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#f472b6">21</text>
-    <text x="84" y="239" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" fill="#cbd5e1">contribuciones por día activo</text>
-  </g>
-  <g>
-    <rect x="367" y="216" width="48" height="6" rx="5" fill="#4f46e5">
-      <animate attributeName="height" values="0;0;6" keyTimes="0;0.333;1" dur="1.20s" fill="freeze"/>
-      <animate attributeName="y" values="222;222;216" keyTimes="0;0.333;1" dur="1.20s" fill="freeze"/>
-      <title>mar 2026: 27 contribuciones</title>
-    </rect>
-    <text x="391" y="210" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" fill="#94a3b8" text-anchor="middle">27<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.733;1" dur="1.50s" fill="freeze"/></text>
-    <text x="391" y="240" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" fill="#94a3b8" text-anchor="middle">mar</text>
-    <rect x="429" y="220" width="48" height="2" rx="5" fill="#4f46e5">
-      <animate attributeName="height" values="0;0;2" keyTimes="0;0.365;1" dur="1.26s" fill="freeze"/>
-      <animate attributeName="y" values="222;222;220" keyTimes="0;0.365;1" dur="1.26s" fill="freeze"/>
-      <title>abr 2026: 0 contribuciones</title>
-    </rect>
-    <text x="453" y="214" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" fill="#94a3b8" text-anchor="middle">0<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.744;1" dur="1.56s" fill="freeze"/></text>
-    <text x="453" y="240" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" fill="#94a3b8" text-anchor="middle">abr</text>
-    <rect x="491" y="220" width="48" height="2" rx="5" fill="#4f46e5">
-      <animate attributeName="height" values="0;0;2" keyTimes="0;0.394;1" dur="1.32s" fill="freeze"/>
-      <animate attributeName="y" values="222;222;220" keyTimes="0;0.394;1" dur="1.32s" fill="freeze"/>
-      <title>may 2026: 0 contribuciones</title>
-    </rect>
-    <text x="515" y="214" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" fill="#94a3b8" text-anchor="middle">0<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.753;1" dur="1.62s" fill="freeze"/></text>
-    <text x="515" y="240" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" fill="#94a3b8" text-anchor="middle">may</text>
-    <rect x="553" y="220" width="48" height="2" rx="5" fill="#4f46e5">
-      <animate attributeName="height" values="0;0;2" keyTimes="0;0.420;1" dur="1.38s" fill="freeze"/>
-      <animate attributeName="y" values="222;222;220" keyTimes="0;0.420;1" dur="1.38s" fill="freeze"/>
-      <title>jun 2026: 0 contribuciones</title>
-    </rect>
-    <text x="577" y="214" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" fill="#94a3b8" text-anchor="middle">0<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.762;1" dur="1.68s" fill="freeze"/></text>
-    <text x="577" y="240" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" fill="#94a3b8" text-anchor="middle">jun</text>
-    <rect x="615" y="220" width="48" height="2" rx="5" fill="#4f46e5">
-      <animate attributeName="height" values="0;0;2" keyTimes="0;0.444;1" dur="1.44s" fill="freeze"/>
-      <animate attributeName="y" values="222;222;220" keyTimes="0;0.444;1" dur="1.44s" fill="freeze"/>
-      <title>jul 2026: 0 contribuciones</title>
-    </rect>
-    <text x="639" y="214" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" fill="#94a3b8" text-anchor="middle">0<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.770;1" dur="1.74s" fill="freeze"/></text>
-    <text x="639" y="240" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" fill="#94a3b8" text-anchor="middle">jul</text>
-    <rect x="677" y="208" width="48" height="14" rx="5" fill="#4f46e5">
-      <animate attributeName="height" values="0;0;14" keyTimes="0;0.467;1" dur="1.50s" fill="freeze"/>
-      <animate attributeName="y" values="222;222;208" keyTimes="0;0.467;1" dur="1.50s" fill="freeze"/>
-      <title>ago 2026: 59 contribuciones</title>
-    </rect>
-    <text x="701" y="202" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" fill="#94a3b8" text-anchor="middle">59<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.778;1" dur="1.80s" fill="freeze"/></text>
-    <text x="701" y="240" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" fill="#94a3b8" text-anchor="middle">ago</text>
-    <rect x="739" y="162" width="48" height="60" rx="5" fill="#4f46e5">
-      <animate attributeName="height" values="0;0;60" keyTimes="0;0.487;1" dur="1.56s" fill="freeze"/>
-      <animate attributeName="y" values="222;222;162" keyTimes="0;0.487;1" dur="1.56s" fill="freeze"/>
-      <title>sep 2026: 255 contribuciones</title>
-    </rect>
-    <text x="763" y="156" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" fill="#94a3b8" text-anchor="middle">255<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.785;1" dur="1.86s" fill="freeze"/></text>
-    <text x="763" y="240" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" fill="#94a3b8" text-anchor="middle">sep</text>
-    <rect x="801" y="153" width="48" height="69" rx="5" fill="#4f46e5">
-      <animate attributeName="height" values="0;0;69" keyTimes="0;0.506;1" dur="1.62s" fill="freeze"/>
-      <animate attributeName="y" values="222;222;153" keyTimes="0;0.506;1" dur="1.62s" fill="freeze"/>
-      <title>oct 2026: 289 contribuciones</title>
-    </rect>
-    <text x="825" y="147" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" fill="#94a3b8" text-anchor="middle">289<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.792;1" dur="1.92s" fill="freeze"/></text>
-    <text x="825" y="240" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" fill="#94a3b8" text-anchor="middle">oct</text>
-    <rect x="863" y="42" width="48" height="180" rx="5" fill="#4f46e5">
-      <animate attributeName="height" values="0;0;180" keyTimes="0;0.524;1" dur="1.68s" fill="freeze"/>
-      <animate attributeName="y" values="222;222;42" keyTimes="0;0.524;1" dur="1.68s" fill="freeze"/>
-      <title>nov 2026: 759 contribuciones</title>
-    </rect>
-    <text x="887" y="36" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" fill="#94a3b8" text-anchor="middle">759<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.798;1" dur="1.98s" fill="freeze"/></text>
-    <text x="887" y="240" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" fill="#94a3b8" text-anchor="middle">nov</text>
-    <rect x="925" y="70" width="48" height="152" rx="5" fill="#c084fc">
-      <animate attributeName="height" values="0;0;152" keyTimes="0;0.540;1" dur="1.74s" fill="freeze"/>
-      <animate attributeName="y" values="222;222;70" keyTimes="0;0.540;1" dur="1.74s" fill="freeze"/>
-      <title>dic 2026: 642 contribuciones</title>
-    </rect>
-    <text x="949" y="64" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" fill="#94a3b8" text-anchor="middle">642<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.804;1" dur="2.04s" fill="freeze"/></text>
-    <text x="949" y="240" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" fill="#94a3b8" text-anchor="middle">dic</text>
-  </g>
-  <text x="980" y="262" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" fill="#64748b" text-anchor="end">Incluye repos privados · actualizado el 22 dic 2026</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="375" viewBox="0 0 1000 375" role="img" aria-label="2.074 contribuciones en 12 meses, 98 días con actividad, 759 en noviembre, el mejor mes. Contribuciones por mes: ago 59, sep 255, oct 289, nov 759, dic 685">
+<rect width="1000" height="375" rx="16" fill="#0f1f3d"/>
+<g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif">
+  <text x="56" y="74" font-size="42" font-weight="700" fill="#ffffff">2.074</text>
+  <text x="56" y="106" font-size="21" fill="#cbd5e1">contribuciones en 12 meses</text>
+  <text x="376" y="74" font-size="42" font-weight="700" fill="#ffffff">98</text>
+  <text x="376" y="106" font-size="21" fill="#cbd5e1">días con actividad</text>
+  <text x="696" y="74" font-size="42" font-weight="700" fill="#ffffff">759</text>
+  <text x="696" y="106" font-size="21" fill="#cbd5e1">en noviembre, el mejor mes</text>
+  <rect x="64" y="296" width="161.6" height="10" rx="4" fill="#3b6fc4"><title>ago 2026: 59 contribuciones</title></rect>
+  <text x="144.8" y="287" font-size="17" fill="#cbd5e1" text-anchor="middle">59</text>
+  <text x="144.8" y="332" font-size="18" fill="#cbd5e1" text-anchor="middle">ago</text>
+  <rect x="241.6" y="262" width="161.6" height="44" rx="4" fill="#3b6fc4"><title>sep 2026: 255 contribuciones</title></rect>
+  <text x="322.4" y="253" font-size="17" fill="#cbd5e1" text-anchor="middle">255</text>
+  <text x="322.4" y="332" font-size="18" fill="#cbd5e1" text-anchor="middle">sep</text>
+  <rect x="419.2" y="257" width="161.6" height="49" rx="4" fill="#3b6fc4"><title>oct 2026: 289 contribuciones</title></rect>
+  <text x="500" y="248" font-size="17" fill="#cbd5e1" text-anchor="middle">289</text>
+  <text x="500" y="332" font-size="18" fill="#cbd5e1" text-anchor="middle">oct</text>
+  <rect x="596.8" y="176" width="161.6" height="130" rx="4" fill="#93c5fd"><title>nov 2026: 759 contribuciones</title></rect>
+  <text x="677.5999999999999" y="167" font-size="17" fill="#cbd5e1" text-anchor="middle">759</text>
+  <text x="677.5999999999999" y="332" font-size="18" fill="#cbd5e1" text-anchor="middle">nov</text>
+  <rect x="774.4" y="189" width="161.6" height="117" rx="4" fill="#3b6fc4"><title>dic 2026: 685 contribuciones</title></rect>
+  <text x="855.1999999999999" y="180" font-size="17" fill="#cbd5e1" text-anchor="middle">685</text>
+  <text x="855.1999999999999" y="332" font-size="18" fill="#cbd5e1" text-anchor="middle">dic</text>
+  <text x="944" y="361" font-size="14" fill="#94a3b8" text-anchor="end">Incluye repositorios privados · 23 dic 2026</text>
+</g>
 </svg>

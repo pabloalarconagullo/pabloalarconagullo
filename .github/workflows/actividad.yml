@@ -2,7 +2,7 @@ name: Tarjeta de actividad
 
 on:
   schedule:
-    - cron: "15 6 * * *" # cada día a las 06:15 UTC, entre los artículos y la serpiente
+    - cron: "15 6 * * *" # cada día a las 06:15 UTC, después de los artículos
   workflow_dispatch:
 
 permissions:
