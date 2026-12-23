@@ -3,7 +3,7 @@
 import { readFileSync, writeFileSync } from "node:fs";
 
 const FEED = "https://graduadosocialred.es/blog/feed.xml";
-const MAX = 5;
+const MAX = 3;
 const START = "<!-- BLOG-POST-LIST:START -->";
 const END = "<!-- BLOG-POST-LIST:END -->";
 
