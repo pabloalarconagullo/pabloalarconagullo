@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="375" viewBox="0 0 1000 375" role="img" aria-label="2.077 contribuciones en 12 meses, 98 días con actividad, 759 en noviembre, el mejor mes. Contribuciones por mes: ago 59, sep 255, oct 289, nov 759, dic 688">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="375" viewBox="0 0 1000 375" role="img" aria-label="2.107 contribuciones en 12 meses, 98 días con actividad, 759 en noviembre, el mejor mes. Contribuciones por mes: ago 59, sep 255, oct 289, nov 759, dic 718">
 <rect width="1000" height="375" rx="16" fill="#0f1f3d"/>
 <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif">
-  <text x="56" y="74" font-size="42" font-weight="700" fill="#ffffff">2.077</text>
+  <text x="56" y="74" font-size="42" font-weight="700" fill="#ffffff">2.107</text>
   <text x="56" y="106" font-size="21" fill="#cbd5e1">contribuciones en 12 meses</text>
   <text x="376" y="74" font-size="42" font-weight="700" fill="#ffffff">98</text>
   <text x="376" y="106" font-size="21" fill="#cbd5e1">días con actividad</text>
@@ -19,8 +19,8 @@
   <rect x="596.8" y="176" width="161.6" height="130" rx="4" fill="#93c5fd"><title>nov 2026: 759 contribuciones</title></rect>
   <text x="677.5999999999999" y="167" font-size="17" fill="#cbd5e1" text-anchor="middle">759</text>
   <text x="677.5999999999999" y="332" font-size="18" fill="#cbd5e1" text-anchor="middle">nov</text>
-  <rect x="774.4" y="188" width="161.6" height="118" rx="4" fill="#3b6fc4"><title>dic 2026: 688 contribuciones</title></rect>
-  <text x="855.1999999999999" y="179" font-size="17" fill="#cbd5e1" text-anchor="middle">688</text>
+  <rect x="774.4" y="183" width="161.6" height="123" rx="4" fill="#3b6fc4"><title>dic 2026: 718 contribuciones</title></rect>
+  <text x="855.1999999999999" y="174" font-size="17" fill="#cbd5e1" text-anchor="middle">718</text>
   <text x="855.1999999999999" y="332" font-size="18" fill="#cbd5e1" text-anchor="middle">dic</text>
   <text x="944" y="361" font-size="14" fill="#94a3b8" text-anchor="end">Incluye repositorios privados · 23 dic 2026</text>
 </g>
