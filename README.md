@@ -20,9 +20,9 @@ Soy Graduado Social y programo las herramientas que hacen falta en una asesoría
 **Últimos artículos**
 
 <!-- BLOG-POST-LIST:START -->
+- [Registro de jornada, control de acceso y datos biométricos: análisis jurídico tras la nueva Guía de la AEPD (diciembre de 2026)](https://graduadosocialred.es/blog/registro-jornada-biometria-guia-aepd-2026.html)
 - [Edad de jubilación en 2027: 67 años o 65 con 38 años y 6 meses cotizados](https://graduadosocialred.es/blog/edad-jubilacion-2027-65-67-anos.html)
 - [Bases y tipos de cotización 2027: lo que ya fija la ley y lo que espera a la Orden](https://graduadosocialred.es/blog/bases-tipos-cotizacion-2027-mei-solidaridad.html)
-- [Nómina de enero de 2027: todo lo que cambia (SMI, MEI, solidaridad, retenciones y bases)](https://graduadosocialred.es/blog/nomina-enero-2027-que-cambia.html)
 <!-- BLOG-POST-LIST:END -->
 
 ## Proyectos abiertos
