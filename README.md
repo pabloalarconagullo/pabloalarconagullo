@@ -17,6 +17,8 @@ Soy Graduado Social y programo las herramientas que hacen falta en una asesoría
 
 <a href="https://graduadosocialred.es"><img src="assets/cifras.svg" width="100%" alt="Más de 1.000 sentencias comentadas, más de 370 convenios colectivos y más de 20 calculadoras laborales"/></a>
 
+**Lo más práctico:** [finiquito](https://graduadosocialred.es/recursos/calculadora-finiquito.html) · [indemnización por despido](https://graduadosocialred.es/recursos/calculadora-indemnizacion-despido.html) · [sueldo neto](https://graduadosocialred.es/recursos/calculadora-sueldo-neto.html) · [plazos](https://graduadosocialred.es/recursos/calculadora-plazos.html) · [todos los recursos](https://graduadosocialred.es/recursos.html) · [jurisprudencia](https://graduadosocialred.es/jurisprudencia.html)
+
 **Últimos artículos**
 
 <!-- BLOG-POST-LIST:START -->
@@ -25,41 +27,43 @@ Soy Graduado Social y programo las herramientas que hacen falta en una asesoría
 - [Bases y tipos de cotización 2027: lo que ya fija la ley y lo que espera a la Orden](https://graduadosocialred.es/blog/bases-tipos-cotizacion-2027-mei-solidaridad.html)
 <!-- BLOG-POST-LIST:END -->
 
-## Proyectos abiertos
+## Proyectos que puedes probar o consultar
 
 | Proyecto | Qué hace | Tecnología |
 |:--|:--|:--|
 | [**Actas**](https://github.com/pabloalarconagullo/actas) | Graba o importa una reunión, la transcribe en tu ordenador y redacta el acta | JavaScript, Whisper, Claude |
 | [**Portfolio**](https://portfolio-pablo.pabloalarcon.workers.dev) | Mi web profesional, con ejemplos y precios ([código](https://github.com/pabloalarconagullo/portfolio)) | Next.js, TypeScript, Cloudflare |
-| [**All4Plans**](https://pabloalarconagullo.github.io/all4plans/) | App móvil para organizar planes en grupo y repartir gastos | Expo, Supabase |
+| [**All4Plans**](https://all4plans.com) | App móvil para organizar viajes y planes en grupo y repartir gastos | Expo, Supabase |
+| [**Caso Dodi**](https://quien-ha-matado-a-dodi.vercel.app) | Juego de deducción: coloca a cada sospechoso en el plano y descubre al culpable | React, TypeScript, PWA |
 | [**Mi Día**](https://pabloalarconagullo.github.io/mi-dia/) | Calendario, tareas, finanzas y notas en una app para el móvil ([código](https://github.com/pabloalarconagullo/mi-dia)) | JavaScript, PWA |
 
 ## Herramientas para asesorías
 
-Su código es privado. Estas son las principales:
+Su código es privado; las que llevan enlace tienen ficha en mi portfolio.
 
 | Herramienta | Qué resuelve |
 |:--|:--|
 | **Revisor de nóminas** | Compara nóminas y contratos con el convenio y las reglas de cotización, sin que los PDF salgan del navegador |
-| **Protocolos360** | Genera 18 protocolos y planes laborales en PDF y Word, con plantillas contrastadas con el BOE |
+| [**Protocolos360**](https://portfolio-pablo.pabloalarcon.workers.dev/proyectos/protocolos360) | Genera 18 protocolos y planes laborales en PDF y Word, con plantillas contrastadas con el BOE |
 | **Gestión de asesoría** | Reúne empresas, trabajadores, expedientes, plazos legales y alertas |
 | **Visor de convenios** | Consulta condiciones y tablas salariales, y calcula salarios |
-| **Clasificador de notificaciones** | Ordena los avisos de LexNET, sedes electrónicas y correo, y calcula sus plazos |
+| [**Clasificador de notificaciones**](https://portfolio-pablo.pabloalarcon.workers.dev/proyectos/clasificador) | Ordena los avisos de LexNET, sedes electrónicas y correo, y calcula sus plazos |
 
 <details>
 <summary><b>Otros proyectos privados</b></summary>
 <br>
 
-- **Laboral:** portal del empleado (en desarrollo), registro horario, control de fijos discontinuos, documento de elementos esenciales del contrato, simulador de IRPF y Contrario de guardia, que busca los puntos débiles de un escrito antes de enviarlo.
-- **Normativa y jurisprudencia:** resumen diario del BOE, base de jurisprudencia social del Tribunal Supremo, LexLaboral (simulador práctico) y Letra pequeña (juego diario sobre el BOE).
-- **Webs:** una asesoría de Elche y una bodega de garnacha.
-- **Otras aplicaciones:** Radar de Subastas, Trading Simulator Pro, PricePilot, JobPilot AI, JARVIS y editores de PDF locales.
+- **Laboral:** portal del empleado (en desarrollo), registro horario, [control de fijos discontinuos](https://portfolio-pablo.pabloalarcon.workers.dev/proyectos/control-fijos-discontinuos), [documento de elementos esenciales del contrato](https://portfolio-pablo.pabloalarcon.workers.dev/proyectos/elementos-esenciales), simulador de IRPF y Contrario de guardia, que busca los puntos débiles de un escrito antes de enviarlo.
+- **Normativa y jurisprudencia:** [resumen diario del BOE](https://portfolio-pablo.pabloalarcon.workers.dev/proyectos/resumen-boe), [base de jurisprudencia social del Tribunal Supremo](https://portfolio-pablo.pabloalarcon.workers.dev/proyectos/jurisprudencia), [LexLaboral](https://portfolio-pablo.pabloalarcon.workers.dev/proyectos/lexlaboral) (simulador práctico) y [Letra pequeña](https://portfolio-pablo.pabloalarcon.workers.dev/proyectos/letra-pequena) (juego diario sobre el BOE).
+- **Webs:** [una asesoría de Elche](https://portfolio-pablo.pabloalarcon.workers.dev/proyectos/cym-web) y [una bodega de garnacha](https://portfolio-pablo.pabloalarcon.workers.dev/proyectos/a-pie-de-tierra).
+- **Otras aplicaciones:** Radar de Subastas, Trading Simulator Pro, PricePilot, JobPilot AI, JARVIS y editores de PDF locales ([PDF Studio](https://portfolio-pablo.pabloalarcon.workers.dev/proyectos/pdf-studio) y [LocalPDF](https://portfolio-pablo.pabloalarcon.workers.dev/proyectos/localpdf)).
+- **Todas las fichas:** [proyectos del portfolio](https://portfolio-pablo.pabloalarcon.workers.dev/proyectos).
 
 </details>
 
 ## Trabajemos juntos
 
-- **Asesorías y despachos:** si repites un proceso a mano cada mes, puedo convertirlo en una herramienta. Escríbeme por [LinkedIn](https://www.linkedin.com/in/alarconagullopablo/).
+- **Asesorías y despachos:** si repites un proceso a mano cada mes, puedo convertirlo en una herramienta. Escríbeme desde la [página de contacto](https://portfolio-pablo.pabloalarcon.workers.dev/contacto) o por [LinkedIn](https://www.linkedin.com/in/alarconagullopablo/).
 - **Negocios que necesitan web:** consulta los [ejemplos y precios](https://portfolio-pablo.pabloalarcon.workers.dev/negocios) o contáctame en [Malt](https://www.malt.com/profile/pabloalarcon).
 
 ## Tecnología
